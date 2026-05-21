@@ -1,0 +1,30 @@
+<header class="sticky inset-0 z-50 border-b border-slate-100 bg-indigo-700 backdrop-blur-lg">
+  <nav
+    class="mx-auto flex items-end max-w-6xl gap-8 px-6 transition-all duration-200 ease-in-out lg:px-12 py-4 font-sans"
+    [ngClass]="{'text-right': dir === 'rtl'}">
+    <div class="relative flex items-center">
+      <h1 class="text-white text-4xl font-bold">
+        {{ 'header.tasks' | translate }}
+      </h1>
+    </div>
+    <div class="flex items-center justify-between flex-grow">
+      <div class="justify-center gap-3 md:gap-6 flex">
+        <a class="rounded-md px-3 py-1.5 font-medium text-white hover:bg-indigo-800 hover:shadow-md shadow-indigo-400/50 transition duration-300"
+          routerLink="/admin/tasks" routerLinkActive="bg-indigo-800">{{ 'header.allTasks' | translate }}</a>
+
+        <a class="rounded-md px-3 py-1.5 font-medium text-white hover:bg-indigo-800 hover:shadow-md shadow-indigo-400/50 transition duration-300"
+          routerLink="/admin/users" routerLinkActive="bg-indigo-800">{{ 'header.users' | translate }}</a>
+      </div>
+
+      <div class="flex gap-4">
+        <button
+          class="rounded-md bg-gradient-to-br from-indigo-600 to-indigo-400 px-3 py-1.5 font-dm text-sm font-medium text-white shadow-md shadow-indigo-400/50 transition-transform duration-200 ease-in-out hover:scale-[1.1]"
+          (click)="changeLanguage()">{{ language == 'en' ? 'عربي' : ('English' | translate) }}</button>
+        <a routerLink="/login" (click)="logout()"
+          class="rounded-md bg-gradient-to-br from-indigo-600 to-indigo-400 px-3 py-1.5 font-dm text-sm font-medium text-white shadow-md shadow-indigo-400/50 transition-transform duration-200 ease-in-out hover:scale-[1.1]">
+          {{ 'header.logout' | translate }}
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>

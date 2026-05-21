@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.toast-success {
+  background-color: #0f766e !important;
+  box-shadow: none !important;
+  margin-top: 10px !important;
+}
+
+.toast-error {
+  background-color: #52565e !important;
+  box-shadow: none !important;
+}

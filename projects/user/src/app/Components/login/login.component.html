@@ -1,0 +1,75 @@
+<div class="min-h-screen bg-gray-100 text-gray-900 flex justify-center">
+  <div class="max-w-screen-xl m-0 sm:m-10 bg-white shadow sm:rounded-lg flex justify-center flex-1">
+    <div class="lg:w-1/2 xl:w-5/12 p-6 sm:p-12">
+      <div class="mt-12 flex flex-col items-center">
+        <h1 class="text-2xl xl:text-3xl font-bold mb-5 text-teal-600 font-serif">
+          {{ 'LOGIN.TITLE' | translate }}
+        </h1>
+        <div class="w-full flex-1">
+          <form class="mx-auto max-w-xs" (ngSubmit)="login()" [formGroup]="formLogin">
+            <div>
+              <input formControlName="email" [placeholder]="'LOGIN.EMAIL_PLACEHOLDER' | translate"
+                class="w-full px-8 py-4 rounded-lg font-medium bg-gray-100 border border-gray-200 placeholder-gray-500 text-sm focus:outline-none focus:border-gray-400 focus:bg-white"
+                type="email" />
+              <div class="text-red-600 ml-2" [hidden]="email?.valid || email?.untouched">
+                <small *ngIf="email?.errors?.['required']">{{ 'LOGIN.EMAIL_REQUIRED' | translate }}</small>
+                <small *ngIf="email?.errors?.['email']">{{ 'LOGIN.EMAIL_INVALID' | translate }}</small>
+              </div>
+            </div>
+
+            <div>
+              <input formControlName="password" [placeholder]="'LOGIN.PASSWORD_PLACEHOLDER' | translate"
+                class="w-full px-8 py-4 rounded-lg font-medium bg-gray-100 border border-gray-200 placeholder-gray-500 text-sm focus:outline-none focus:border-gray-400 focus:bg-white mt-5"
+                type="password" />
+              <div class="text-red-600 ml-2" [hidden]="password?.valid || password?.untouched">
+                <small *ngIf="password?.errors?.['required']">{{ 'LOGIN.PASSWORD_REQUIRED' | translate }}</small>
+                <small *ngIf="password?.errors?.['minlength']">
+                  {{ 'LOGIN.PASSWORD_MINLENGTH' | translate }}
+                </small>
+                <small *ngIf="password?.errors?.['maxlength']">
+                  {{ 'LOGIN.PASSWORD_MAXLENGTH' | translate }}
+                </small>
+              </div>
+            </div>
+
+            <button type="submit" [disabled]="formLogin.invalid && formLogin.touched"
+              class="disabled:opacity-[0.6] disabled:cursor-not-allowed mt-5 tracking-wide font-semibold bg-teal-400 text-white w-full py-4 rounded-lg hover:bg-teal-700 transition-all duration-300 ease-in-out flex items-center justify-center focus:shadow-outline focus:outline-none">
+              <svg class="w-6 h-6 -ml-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                <circle cx="8.5" cy="7" r="4" />
+                <path d="M20 8v6M23 11h-6" />
+              </svg>
+              <span class="mx-4">{{ 'LOGIN.SUBMIT' | translate }}</span>
+            </button>
+            <a class="mt-2 mx-auto block text-xs text-teal-600 text-center cursor-pointer" routerLink="/signup">
+              {{ 'LOGIN.CREATE_ACCOUNT' | translate }}
+            </a>
+
+            <p class="mt-6 text-xs text-gray-600 text-center">
+              {{ 'LOGIN.TERMS' | translate }}
+              <a href="#" class="border-b border-gray-500 border-dotted">
+                {{ 'LOGIN.TERMS_LINK' | translate }}
+              </a>
+              {{ 'LOGIN.AND' | translate }}
+              <a href="#" class="border-b border-gray-500 border-dotted">
+                {{ 'LOGIN.PRIVACY_LINK' | translate }}
+              </a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="flex-1 bg-teal-100 text-center hidden md:flex">
+      <div class="m-12 xl:m-16 w-full bg-contain bg-center bg-no-repeat"
+        style="background-image: url('./imgs/background.svg')"></div>
+    </div>
+  </div>
+  <div class="flex items-start justify-center m-3">
+    <button
+      class="rounded-md bg-gradient-to-br from-teal-600 to-teal-400 px-3 py-1.5 font-dm text-sm font-medium text-white shadow-md shadow-teal-400/50 transition-transform duration-200 ease-in-out hover:scale-[1.1]"
+      (click)="changeLanguage()">
+      {{ language == "en" ? "عربي" : "English" }}
+    </button>
+  </div>
+</div>

@@ -1,0 +1,84 @@
+{
+  "logIn": {
+    "login": "تسجيل الدخول"
+  },
+  "form": {
+    "emailPlaceholder": "البريد الإلكتروني",
+    "passwordPlaceholder": "كلمة المرور",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailInvalid": "أدخل بريدًا إلكترونيًا صالحًا",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "passwordMinLength": "يجب ألا تقل كلمة المرور عن 5 أحرف.",
+    "passwordMaxLength": "يجب ألا تتجاوز كلمة المرور 20 حرفًا.",
+    "addNewTask": "إضافة مهمة جديدة",
+    "title": "العنوان",
+    "users": "المستخدمين",
+    "deadlineDate": "تاريخ الانتهاء",
+    "description": "الوصف"
+  },
+  "buttons": {
+    "login": "تسجيل الدخول",
+    "create": "إنشاء",
+    "update": "تحديث",
+    "close": "إغلاق"
+  },
+  "confirmation": {
+    "discardChanges": "هل أنت متأكد من أنك تريد تجاهل التغييرات؟",
+    "yes": "نعم",
+    "no": "لا"
+  },
+  "header": {
+    "tasks": "المهام",
+    "allTasks": "جميع المهام",
+    "users": "المستخدمين",
+    "logout": "تسجيل الخروج"
+  },
+  "terms": {
+    "agreement": "أوافق على الالتزام بـ",
+    "terms": "شروط الخدمة",
+    "privacy": "سياسة الخصوصية"
+  },
+  "tasks": {
+    "addTask": "إضافة مهمة",
+    "searchPlaceholder": "ابحث",
+    "filterByUser": "حسب المستخدم",
+    "filterByStatus": "الحالة",
+    "dateRangeLabel": "أدخل نطاق التاريخ",
+    "startDate": "البداية",
+    "endDate": "النهاية",
+    "complete": "مكتملة",
+    "inProgress": "قيد التنفيذ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "picture": "صورة",
+    "title": "عنوان",
+    "user": "مستخدم",
+    "deadline": "موعد التسليم",
+    "status": "حالة",
+    "actions": "الإجراءات",
+    "taskDeleted": "تم حذف المهمة",
+    "number": "رقم"
+  },
+  "pagination": {
+    "previous": "السابق",
+    "next": "التالي"
+  },
+  "TASK_CREATED_SUCCESS": "تم إنشاء المهمة بنجاح",
+  "TASK_UPDATED_SUCCESS": "تم تحديث المهمة بنجاح",
+  "LOGIN_SUCCESS": "تم تسجيل الدخول بنجاح!",
+  "ERROR_TASK_UNCOMPLETED": "لا يمكنك تغيير حالة المستخدم. المستخدم لديه مهام غير مكتملة.",
+  "ERROR_USER_DELETE_UNCOMPLETED_TASK": "لا يمكنك حذف المستخدم. المستخدم لديه مهام غير مكتملة.",
+  "SUCCESS_STATUS_UPDATED": "تم تحديث حالة المستخدم بنجاح.",
+  "SUCCESS_USER_DELETED": "تم حذف المستخدم بنجاح.",
+  "SEARCH_PLACEHOLDER": "ابحث هنا",
+  "SEARCH_BUTTON": "بحث",
+  "NO_TASKS_ASSIGNED": "لا توجد مهام مكلفة",
+  "DELETE_BUTTON": "حذف",
+  "ACTIVE_BUTTON": "نشط",
+  "INACTIVE_BUTTON": "غير نشط",
+  "USER_NO": "رقم.",
+  "USER_NAME": "الاسم",
+  "USER_EMAIL": "البريد الإلكتروني",
+  "USER_TASKS": "المهام المكلفة",
+  "USER_EDIT": "تعديل"
+}

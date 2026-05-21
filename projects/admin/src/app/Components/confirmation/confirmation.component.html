@@ -1,0 +1,15 @@
+<div class="container bg-white p-8 text-center" [ngClass]="{'text-right': dir === 'rtl'}">
+  <h2 class="text-indigo-900 mb-5 font-semibold text-3xl">
+    {{ 'confirmation.discardChanges' | translate }}
+  </h2>
+  <footer class="flex items-center gap-5 justify-center">
+    <button (click)="confirm()"
+      class="hover:shadow-form w-1/3 rounded-md bg-green-700 py-3 px-8 text-center text-base font-semibold text-white outline-none">
+      {{ 'confirmation.yes' | translate }}
+    </button>
+    <button (click)="ignore()"
+      class="hover:shadow-form w-1/3 rounded-md bg-red-700 py-3 px-8 text-center text-base font-semibold text-white outline-none">
+      {{ 'confirmation.no' | translate }}
+    </button>
+  </footer>
+</div>

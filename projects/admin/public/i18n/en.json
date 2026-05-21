@@ -1,0 +1,84 @@
+{
+  "logIn": {
+    "login": "Login"
+  },
+  "form": {
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "emailRequired": "Email is Required",
+    "emailInvalid": "Enter a valid Email",
+    "passwordRequired": "Password is Required",
+    "passwordMinLength": "Password must be at least 5 characters long.",
+    "passwordMaxLength": "Password must not exceed 20 characters.",
+    "addNewTask": "Add New Task",
+    "title": "Title",
+    "users": "Users",
+    "deadlineDate": "Deadline Date",
+    "description": "Description"
+  },
+  "buttons": {
+    "login": "Login",
+    "create": "Create",
+    "update": "Update",
+    "close": "Close"
+  },
+  "confirmation": {
+    "discardChanges": "Are you sure that you want to discard your changes?!",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "header": {
+    "tasks": "Tasks",
+    "allTasks": "All Tasks",
+    "users": "Users",
+    "logout": "Logout"
+  },
+  "terms": {
+    "agreement": "I agree to abide by templatana's",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  },
+  "tasks": {
+    "addTask": "Add Task",
+    "searchPlaceholder": "Search",
+    "filterByUser": "By User",
+    "filterByStatus": "Status",
+    "dateRangeLabel": "Enter a date range",
+    "startDate": "Start",
+    "endDate": "End",
+    "complete": "Complete",
+    "inProgress": "In-Progress",
+    "edit": "Edit",
+    "delete": "Delete",
+    "picture": "Picture",
+    "title": "Title",
+    "user": "User",
+    "deadline": "Deadline",
+    "status": "Status",
+    "actions": "Actions",
+    "taskDeleted": "Task Deleted",
+    "number": "No."
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "TASK_CREATED_SUCCESS": "Task Created Successfully",
+  "TASK_UPDATED_SUCCESS": "Task Updated Successfully",
+  "LOGIN_SUCCESS": "Login successful!",
+  "ERROR_TASK_UNCOMPLETED": "You can't change the user status. User has uncompleted tasks.",
+  "ERROR_USER_DELETE_UNCOMPLETED_TASK": "You can't delete the user. User has uncompleted tasks.",
+  "SUCCESS_STATUS_UPDATED": "User status updated successfully.",
+  "SUCCESS_USER_DELETED": "User deleted successfully.",
+  "SEARCH_PLACEHOLDER": "Search here",
+  "SEARCH_BUTTON": "Search",
+  "NO_TASKS_ASSIGNED": "No Tasks Assigned",
+  "DELETE_BUTTON": "Delete",
+  "ACTIVE_BUTTON": "Active",
+  "INACTIVE_BUTTON": "In-Active",
+  "USER_NO": "No.",
+  "USER_NAME": "Name",
+  "USER_EMAIL": "Email",
+  "USER_TASKS": "Tasks Assigned",
+  "USER_EDIT": "Edit"
+}

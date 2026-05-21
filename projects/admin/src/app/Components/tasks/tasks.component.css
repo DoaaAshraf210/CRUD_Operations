@@ -1,0 +1,50 @@
+::ng-deep .mat-mdc-form-field-has-icon-suffix .mat-mdc-text-field-wrapper {
+  background-color: transparent !important;
+  border: 2px solid #312e81;
+  border-radius: 4px;
+}
+::ng-deep
+  .mat-mdc-form-field:not(.mat-form-field-disabled)
+  .mat-mdc-floating-label.mdc-floating-label {
+  color: #3730a3 !important;
+  font-weight: bold;
+}
+::ng-deep .mat-mdc-form-field-subscript-wrapper {
+  display: none !important;
+}
+
+::ng-deep
+  .mdc-text-field--filled:not(.mdc-text-field--disabled)
+  .mdc-line-ripple::before,
+::ng-deep
+  .mdc-text-field--filled:not(.mdc-text-field--disabled)
+  .mdc-line-ripple::after {
+  display: none !important;
+}
+
+::ng-deep .mdc-text-field--filled:not(.mdc-text-field--disabled):hover {
+  background: #eef2ff !important;
+}
+
+::ng-deep .mat-mdc-icon-button img,
+::ng-deep .mat-mdc-icon-button svg {
+  color: #3730a3 !important;
+}
+::ng-deep
+  .mat-mdc-text-field-wrapper
+  .mat-mdc-form-field-flex
+  .mat-mdc-floating-label {
+  top: 24px !important;
+}
+::ng-deep .ngx-pagination .current {
+  background: #312e81 !important;
+  color: #fff !important;
+}
+
+::ng-deep .ngx-pagination a,
+::ng-deep .ngx-pagination button {
+  color: #312e81 !important;
+  display: block;
+  padding: 0.1875rem 0.625rem;
+  border-radius: 0;
+}
